@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee" version="5.0">
+
+  <servlet>
+    <servlet-name>AddGoalServlet</servlet-name>
+    <servlet-class>com.goals.controller.AddGoalServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>AddGoalServlet</servlet-name>
+    <url-pattern>/AddGoalServlet</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>UpdateGoalServlet</servlet-name>
+    <servlet-class>com.goals.controller.UpdateGoalServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>UpdateGoalServlet</servlet-name>
+    <url-pattern>/UpdateGoalServlet</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>DeleteGoalServlet</servlet-name>
+    <servlet-class>com.goals.controller.DeleteGoalServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>DeleteGoalServlet</servlet-name>
+    <url-pattern>/DeleteGoalServlet</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>ListGoalServlet</servlet-name>
+    <servlet-class>com.goals.controller.ListGoalServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>ListGoalServlet</servlet-name>
+    <url-pattern>/ListGoalServlet</url-pattern>
+  </servlet-mapping>
+
+  <welcome-file-list>
+    <welcome-file>index.jsp</welcome-file>
+  </welcome-file-list>
+</web-app>

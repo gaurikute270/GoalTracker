@@ -1,0 +1,55 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    margin: 0;
+    padding: 20px;
+    color: #222;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+h1, h2 { color: #2b6cb0; }
+
+.nav { margin-bottom: 15px; }
+.btn {
+    display: inline-block;
+    background: #2b6cb0;
+    color: white;
+    padding: 8px 12px;
+    margin: 6px 6px 12px 0;
+    border-radius: 4px;
+    text-decoration: none;
+}
+.btn:hover { opacity: 0.9; }
+
+label { font-weight: bold; margin-top: 8px; display:block; }
+input[type="text"], textarea, select {
+    width: 100%;
+    padding: 8px;
+    margin: 6px 0 12px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.goals-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+}
+.goals-table th, .goals-table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+.goals-table th {
+    background: #2b6cb0;
+    color: white;
+}
